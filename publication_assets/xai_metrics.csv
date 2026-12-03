@@ -1,0 +1,9 @@
+model,method,modality,n,mass_in_boxes,box_area_frac,concentration,pointing_game,iou_equal_area,iou_at_half_max
+fusion_xattn,attention_rollout,ot,206,0.0953,0.0254,2.6185,0.3447,0.0884,0.0896
+fusion_xattn,attention_rollout,pb,242,0.1861,0.0651,1.7698,0.1446,0.1268,0.0399
+ot_resnet18,gradcam,ot,206,0.0532,0.0254,1.824,0.2087,0.0633,0.069
+ot_resnet18,integrated_gradients,ot,206,0.0495,0.0254,2.2266,0.1359,0.0413,0.0039
+pb_resnet18,gradcam,pb,242,0.1151,0.0651,2.0119,0.4876,0.1776,0.1391
+pb_resnet18,integrated_gradients,pb,242,0.0961,0.0651,1.7752,0.157,0.0727,0.0027
+reference,uniform,ot,206,0.0254,0.0254,1.0,0.0,0.0254,0.0254
+reference,uniform,pb,242,0.0651,0.0651,1.0,0.0,0.0651,0.0651

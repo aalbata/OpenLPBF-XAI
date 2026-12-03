@@ -1,0 +1,18 @@
+# Downloads and extracted data (scripts/00_download_zenodo.py, scripts/12_external_builds.py)
+data/raw/
+data/external/
+
+# Cached encoder features
+data/processed/cache/
+
+# Trained weights and files of interrupted runs
+results/weights/
+results/repeated/weights/
+results/external_builds/weights/
+*.resume.pt
+results/model_metrics_partial.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/

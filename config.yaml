@@ -1,0 +1,72 @@
+# OpenLPBF-XAI pipeline configuration, with the settings used for the reported results.
+
+seed: 17
+threads: 3                 # torch CPU threads in every stage; trained models and
+                           # EfficientNet-B0 features depend on the thread count, so
+                           # results are bitwise reproducible only with this value
+
+data:
+  # The model input is the dataset authors' preprocessed (cropped) image of a layer,
+  # resized to a square and normalized with the mean and standard deviation of ImageNet.
+  image_size: 224          # side of the square, applied to both modalities
+
+splits:
+  block_size: 80           # consecutive layers per block, within one build job
+  fractions: [0.70, 0.15, 0.15]   # train / val / test over blocks, per job
+  buffer_layers: 3         # layers dropped on each side of a boundary between
+                           # blocks that belong to different splits
+  seed: 17
+
+severity:
+  # Annotation-derived severity index; see publication_assets/severity_definition.md
+  weights:
+    total_area: 0.40
+    largest_area: 0.25
+    count: 0.20
+    agreement: 0.15
+  caps:
+    total_area_frac: 0.15  # area fraction at which the term saturates
+    largest_area_frac: 0.08
+  count_scale: 4.0         # t_count = 1 - exp(-n_boxes / count_scale)
+
+features:
+  backbones: [resnet18, efficientnet_b0]
+  spatial_backbone: resnet18   # spatial 7x7 maps cached for fusion models
+  batch_size: 16
+  dtype: float16
+
+training:
+  batch_size: 64
+  epochs: 60
+  lr: 0.001
+  weight_decay: 0.0001
+  early_stopping_patience: 12    # epochs without a higher validation balanced accuracy
+  severity_loss_weight: 1.0
+  pos_weight_from_train: true    # class-imbalance handling for BCE
+
+models:
+  main: [pb_resnet18, ot_resnet18, pb_effb0, ot_effb0, fusion_early, fusion_late, fusion_xattn]
+  lojo: [pb_resnet18, ot_resnet18, fusion_early, fusion_late, fusion_xattn]
+
+xattn:
+  dim: 192
+  heads: 4
+  blocks: 2
+  dropout: 0.1
+
+repeated:                  # scripts/08_repeated_runs.py
+  n_configurations: 5      # best-scoring block-split candidates; 1 = primary split
+  training_seeds: [17, 18, 19]   # 17 is the primary seed
+
+severity_variants:         # alternative severity definitions (sensitivity analysis)
+  # weights are renormalized to sum to one; cap_factor scales both area caps
+  equal_weights:
+    weights: {total_area: 1.0, largest_area: 1.0, count: 1.0, agreement: 1.0}
+  no_agreement:
+    weights: {total_area: 0.40, largest_area: 0.25, count: 0.20, agreement: 0.0}
+  area_terms_only:
+    weights: {total_area: 0.40, largest_area: 0.25, count: 0.0, agreement: 0.0}
+  caps_raised:
+    cap_factor: 1.5
+  caps_lowered:
+    cap_factor: 0.5

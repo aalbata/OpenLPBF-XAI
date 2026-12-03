@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these result files, please cite this repository."
+type: software
+title: "OpenLPBF-XAI"
+abstract: "Code, configuration and result files of the study \"Evaluating Powder-Bed and Optical Tomography Image Fusion for Layer-Level Defect Assessment in Laser Powder Bed Fusion\"."
+authors:
+  - family-names: "Al Bataineh"
+    given-names: "Ali"
+    orcid: "https://orcid.org/0000-0001-9530-7950"
+    affiliation: "Faculty of Computer Information Science, Higher Colleges of Technology, Abu Dhabi, United Arab Emirates"
+  - family-names: "Vamsi"
+    given-names: "Bandi"
+    affiliation: "Department of Artificial Intelligence, Madanapalle Institute of Technology & Science (MITS), Deemed to be University, Madanapalle, India"
+repository-code: "https://github.com/aalbata/OpenLPBF-XAI"
+license: MIT
+date-released: "2026-12-03"
+keywords:
+  - laser powder bed fusion
+  - additive manufacturing
+  - in-situ monitoring
+  - sensor fusion
+  - optical tomography
+  - explainable AI
+  - benchmark

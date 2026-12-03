@@ -1,0 +1,17 @@
+unit,comparison,metric,comparisons,units_min,units_max,a_lower,a_lower_excludes_zero,a_higher,a_higher_excludes_zero,mean_interval_width
+10,fusion_minus_pb_only,balanced_accuracy,15,46,47,12,9,3,0,0.09444
+10,fusion_minus_pb_only,roc_auc,15,46,47,13,9,2,0,0.08367
+10,fusion_minus_pb_only,sev_mae,15,46,47,6,2,9,7,2.680619
+10,neural_minus_ridge_pb,sev_mae,10,46,47,1,0,9,6,1.714967
+20,fusion_minus_pb_only,balanced_accuracy,15,24,24,12,7,3,0,0.119944
+20,fusion_minus_pb_only,roc_auc,15,24,24,13,8,2,0,0.109976
+20,fusion_minus_pb_only,sev_mae,15,24,24,6,1,9,5,3.475442
+20,neural_minus_ridge_pb,sev_mae,10,24,24,1,0,9,4,2.188399
+40,fusion_minus_pb_only,balanced_accuracy,15,12,12,12,4,3,0,0.142262
+40,fusion_minus_pb_only,roc_auc,15,12,12,13,6,2,0,0.128442
+40,fusion_minus_pb_only,sev_mae,15,12,12,6,1,9,4,4.305255
+40,neural_minus_ridge_pb,sev_mae,10,12,12,1,0,9,2,2.637464
+block,fusion_minus_pb_only,balanced_accuracy,15,6,6,12,3,3,0,0.171501
+block,fusion_minus_pb_only,roc_auc,15,6,6,13,3,2,0,0.150006
+block,fusion_minus_pb_only,sev_mae,15,6,6,6,0,9,3,5.417742
+block,neural_minus_ridge_pb,sev_mae,10,6,6,1,0,9,3,3.075684
