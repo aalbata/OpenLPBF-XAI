@@ -1,0 +1,6 @@
+configuration,trial_seed,score,n_train_paired,pos_rate_train_paired,blocks_train,n_val_paired,pos_rate_val_paired,blocks_val,n_test_paired,pos_rate_test_paired,blocks_test,n_buffer
+1,459,0.009595,1680,0.5899,23,428,0.5794,6,420,0.5881,6,108
+2,322,0.012281,1681,0.5925,23,426,0.5822,6,421,0.5724,6,108
+3,273,0.013397,1689,0.5903,23,422,0.5735,6,417,0.5923,6,108
+4,217,0.013457,1691,0.5925,23,414,0.5894,6,417,0.5683,6,114
+5,259,0.015716,1679,0.5783,23,415,0.6,6,422,0.5972,6,120

@@ -1,0 +1,3 @@
+model,modality,n,mean,median,share_above_0_25,max
+ot_resnet18,ot,206,0.25414,0.0317,0.058252,12.298
+pb_resnet18,pb,242,0.088201,0.01665,0.049587,5.023

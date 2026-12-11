@@ -1,0 +1,406 @@
+{
+  "zenodo": {
+    "doi": "10.5281/zenodo.14996806",
+    "publication_date": "2025-03-09",
+    "license": "cc-by-4.0",
+    "creators": [
+      "Yin, Xinyi",
+      "Akmal, Jan Sher",
+      "Salmi, Mika",
+      "Bj\u00f6rkstrand, Roy"
+    ],
+    "files": {
+      "Preprocessed Data.zip": {
+        "size": 774653529,
+        "checksum": "md5:9179e126c33d1facbfb443af0fd6c677"
+      },
+      "Croped Defects and Classification.zip": {
+        "size": 394694431,
+        "checksum": "md5:22a0bb286349584c61bab5ff47f3ea73"
+      },
+      "Original Images and Manual Labels.zip": {
+        "size": 437503887,
+        "checksum": "md5:9d5ed884aecacb9ada5d0cca7c15d4b7"
+      }
+    }
+  },
+  "file_counts": {
+    "orig_pb_img": 2638,
+    "orig_pb_xml": 1530,
+    "orig_ot_img": 2674,
+    "orig_ot_xml": 1124,
+    "prep_pb_img": 2638,
+    "prep_pb_xml": 1530,
+    "prep_ot_img": 2674,
+    "prep_ot_xml": 1124,
+    "crop_pb_def": 1530,
+    "crop_pb_good": 1108,
+    "crop_ot_def": 1124,
+    "crop_ot_good": 1550
+  },
+  "total_files": 21244,
+  "image_dimensions": {
+    "orig_pb_img": {
+      "sizes": {
+        "1280x1024": 2638
+      },
+      "modes": {
+        "L": 2638
+      }
+    },
+    "orig_ot_img": {
+      "sizes": {
+        "2000x2000": 2674
+      },
+      "modes": {
+        "RGB": 2674
+      }
+    },
+    "prep_pb_img": {
+      "sizes": {
+        "1096x754": 2638
+      },
+      "modes": {
+        "RGB": 2638
+      }
+    },
+    "prep_ot_img": {
+      "sizes": {
+        "1660x1611": 2674
+      },
+      "modes": {
+        "RGB": 2674
+      }
+    }
+  },
+  "unparsed_filenames": {
+    "pb": [],
+    "ot": []
+  },
+  "annotation_files_without_boxes": {
+    "pb": [
+      "SI383820211201123521_00087_20211201T142533.828000.xml"
+    ],
+    "ot": [
+      "SI383820240226095904_120_002_420_Int_32F.xml",
+      "SI383820240226095904_3_000_080_Int_32F.xml"
+    ]
+  },
+  "build_jobs": {
+    "SI383820211201123521": {
+      "pb_images": 1000,
+      "ot_images": 1005,
+      "pb_counter_range": [
+        9,
+        1008
+      ],
+      "ot_counter_range": [
+        11,
+        1015
+      ],
+      "pb_counter_gaps": 0,
+      "ot_counter_gaps": 0,
+      "ot_z_range_mm": [
+        0.24,
+        40.0
+      ],
+      "ot_z_steps_mm": {
+        "0.02": 20,
+        "0.04": 984
+      },
+      "pb_interframe_seconds_median": 23.4,
+      "paired_layers_same_counter": 998,
+      "labeled": {
+        "pb": 406,
+        "ot": 30,
+        "both": 26,
+        "pb_only": 379,
+        "ot_only": 4,
+        "neither": 589
+      }
+    },
+    "SI383820240226095904": {
+      "pb_images": 271,
+      "ot_images": 286,
+      "pb_counter_range": [
+        9,
+        279
+      ],
+      "ot_counter_range": [
+        0,
+        285
+      ],
+      "pb_counter_gaps": 0,
+      "ot_counter_gaps": 0,
+      "ot_z_range_mm": [
+        0.02,
+        5.72
+      ],
+      "ot_z_steps_mm": {
+        "0.02": 285
+      },
+      "pb_interframe_seconds_median": 48.4,
+      "paired_layers_same_counter": 271,
+      "labeled": {
+        "pb": 127,
+        "ot": 126,
+        "both": 115,
+        "pb_only": 12,
+        "ot_only": 5,
+        "neither": 139
+      }
+    },
+    "SI383820240318120348": {
+      "pb_images": 1367,
+      "ot_images": 1383,
+      "pb_counter_range": [
+        9,
+        1375
+      ],
+      "ot_counter_range": [
+        0,
+        1382
+      ],
+      "pb_counter_gaps": 0,
+      "ot_counter_gaps": 0,
+      "ot_z_range_mm": [
+        0.04,
+        28.66
+      ],
+      "ot_z_steps_mm": {
+        "0.02": 1333,
+        "0.04": 49
+      },
+      "pb_interframe_seconds_median": 21.9,
+      "paired_layers_same_counter": 1367,
+      "labeled": {
+        "pb": 996,
+        "ot": 966,
+        "both": 949,
+        "pb_only": 47,
+        "ot_only": 6,
+        "neither": 365
+      }
+    }
+  },
+  "pairing_totals": {
+    "paired": 2636,
+    "both_labeled": 1090,
+    "pb_only_labeled": 438,
+    "ot_only_labeled": 15,
+    "none_labeled": 1093,
+    "pb_unpaired": 2,
+    "ot_unpaired": 38
+  },
+  "annotations": {
+    "orig_pb": {
+      "n_xml": 1530,
+      "n_boxes": 5001,
+      "classes": {
+        "defects": 5001
+      },
+      "boxes_per_image_hist": {
+        "1": 347,
+        "2": 111,
+        "3": 572,
+        "4": 216,
+        "5": 100,
+        "6": 64,
+        "7": 47,
+        "8": 35,
+        "9": 26,
+        "10": 8,
+        "11": 3,
+        "12": 1
+      },
+      "box_area_fraction": {
+        "min": 4e-05,
+        "median": 0.00632,
+        "mean": 0.01575,
+        "max": 0.06413
+      },
+      "image_total_area_fraction": {
+        "min": 0.0,
+        "median": 0.02166,
+        "mean": 0.05148,
+        "max": 0.14951
+      },
+      "out_of_bounds_boxes": 0,
+      "degenerate_boxes": 1,
+      "stale_size_tags": 0,
+      "xml_without_image": []
+    },
+    "orig_ot": {
+      "n_xml": 1124,
+      "n_boxes": 4339,
+      "classes": {
+        "overheated": 4339
+      },
+      "boxes_per_image_hist": {
+        "0": 2,
+        "1": 77,
+        "2": 107,
+        "3": 455,
+        "4": 202,
+        "5": 103,
+        "6": 60,
+        "7": 45,
+        "8": 35,
+        "9": 17,
+        "10": 11,
+        "11": 5,
+        "14": 3,
+        "20": 1,
+        "25": 1
+      },
+      "box_area_fraction": {
+        "min": 1e-05,
+        "median": 0.00173,
+        "mean": 0.00597,
+        "max": 0.01911
+      },
+      "image_total_area_fraction": {
+        "min": 0.0,
+        "median": 0.02696,
+        "mean": 0.02305,
+        "max": 0.09077
+      },
+      "out_of_bounds_boxes": 0,
+      "degenerate_boxes": 0,
+      "stale_size_tags": 0,
+      "xml_without_image": []
+    },
+    "prep_pb": {
+      "n_xml": 1530,
+      "n_boxes": 5000,
+      "classes": {
+        "defects": 5000
+      },
+      "boxes_per_image_hist": {
+        "0": 1,
+        "1": 346,
+        "2": 111,
+        "3": 572,
+        "4": 216,
+        "5": 100,
+        "6": 64,
+        "7": 47,
+        "8": 35,
+        "9": 26,
+        "10": 8,
+        "11": 3,
+        "12": 1
+      },
+      "box_area_fraction": {
+        "min": 6e-05,
+        "median": 0.01003,
+        "mean": 0.02498,
+        "max": 0.10172
+      },
+      "image_total_area_fraction": {
+        "min": 0.0,
+        "median": 0.03432,
+        "mean": 0.08165,
+        "max": 0.23713
+      },
+      "out_of_bounds_boxes": 0,
+      "degenerate_boxes": 0,
+      "stale_size_tags": 1530,
+      "xml_without_image": []
+    },
+    "prep_ot": {
+      "n_xml": 1124,
+      "n_boxes": 4339,
+      "classes": {
+        "overheated": 4339
+      },
+      "boxes_per_image_hist": {
+        "0": 2,
+        "1": 77,
+        "2": 107,
+        "3": 455,
+        "4": 202,
+        "5": 103,
+        "6": 60,
+        "7": 45,
+        "8": 35,
+        "9": 17,
+        "10": 11,
+        "11": 5,
+        "14": 3,
+        "20": 1,
+        "25": 1
+      },
+      "box_area_fraction": {
+        "min": 1e-05,
+        "median": 0.00258,
+        "mean": 0.00893,
+        "max": 0.02858
+      },
+      "image_total_area_fraction": {
+        "min": 0.0,
+        "median": 0.04033,
+        "mean": 0.03448,
+        "max": 0.13576
+      },
+      "out_of_bounds_boxes": 0,
+      "degenerate_boxes": 0,
+      "stale_size_tags": 1124,
+      "xml_without_image": []
+    }
+  },
+  "prep_crop_offsets": {
+    "pb": {
+      "modal_offset_xy": [
+        152,
+        142
+      ],
+      "n_files_checked": 1530,
+      "n_violations": 1,
+      "violation_files": [
+        "SI383820211201123521_00087_20211201T142533.828000.xml"
+      ]
+    },
+    "ot": {
+      "modal_offset_xy": [
+        260,
+        245
+      ],
+      "n_files_checked": 1124,
+      "n_violations": 0,
+      "violation_files": []
+    }
+  },
+  "image_level_balance": {
+    "pb": {
+      "total": 2638,
+      "annotation_files": 1530,
+      "defective": 1529,
+      "non_defective": 1109,
+      "defective_frac": 0.5796
+    },
+    "ot": {
+      "total": 2674,
+      "annotation_files": 1124,
+      "defective": 1122,
+      "non_defective": 1552,
+      "defective_frac": 0.4196
+    }
+  },
+  "classification_crops": {
+    "pb_defects": 1530,
+    "pb_good": 1108,
+    "ot_defects": 1124,
+    "ot_good": 1550,
+    "note": "'Defects' are variable-size defect-centered crops of annotated frames; 'Good' are the full un-annotated frames at native resolution. Image size therefore correlates with the class label; this set is not used for the main study."
+  },
+  "splits_provided_by_authors": false,
+  "inconsistencies": [
+    "2 PB filenames omit fractional seconds in the timestamp (handled by the parser).",
+    "Preprocessed annotation XMLs keep the original image size in their <size> tag while their box coordinates are in the cropped frame (PB 1530, OT 1124 stale tags).",
+    "Preprocessed boxes are original boxes translated by a constant crop offset: PB [152, 142], OT [260, 245]; 1 PB and 0 OT files deviate.",
+    "Box totals differ by one between original and preprocessed PB sets (5001 vs 5000).",
+    "1 PB and 2 OT annotation files hold no box of positive area; their images count as not annotated.",
+    "Zenodo description mentions PB capture before and after each layer's exposure, but the published export contains exactly one PB frame per layer counter at a near-constant cadence; no pre/post-exposure pairs exist in the released data."
+  ]
+}

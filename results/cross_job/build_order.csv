@@ -1,0 +1,4 @@
+job,paired_layers,positives_in_first_10,positives_in_first_20,positives_in_first_50,layers_until_both_classes_5,share_of_job
+job1,998,10,19,49,256,0.256513
+job2,271,0,0,0,144,0.531365
+job3,1367,0,0,0,134,0.098025

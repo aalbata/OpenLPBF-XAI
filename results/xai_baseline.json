@@ -1,0 +1,20 @@
+{
+ "pb_resnet18": {
+  "baseline_logit": 0.3696,
+  "n_layers": 242,
+  "median_logit": 2.5366,
+  "share_within_1": 0.2521
+ },
+ "ot_resnet18": {
+  "baseline_logit": -0.8744,
+  "n_layers": 206,
+  "median_logit": 5.9925,
+  "share_within_1": 0.0825
+ },
+ "fusion_xattn": {
+  "baseline_logit": 5.763,
+  "n_layers": 247,
+  "median_logit": 5.8778,
+  "share_within_1": 0.3117
+ }
+}

@@ -1,0 +1,5 @@
+encoder,modality,n,job_balanced_accuracy,chance
+resnet18,pb,2636,1.0,0.333333
+resnet18,ot,2636,0.999512,0.333333
+efficientnet_b0,pb,2636,1.0,0.333333
+efficientnet_b0,ot,2636,1.0,0.333333

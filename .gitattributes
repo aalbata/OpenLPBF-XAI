@@ -1,0 +1,4 @@
+# Text files keep LF line endings on every system, so that the distributed
+# files match the checksums of SHA256SUMS and the comparison of reproduce.py.
+* text=auto eol=lf
+*.pdf binary

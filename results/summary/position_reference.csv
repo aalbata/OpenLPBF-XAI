@@ -1,0 +1,6 @@
+configuration,n_test,balanced_accuracy,accuracy,test_blocks,n_test_defective,share_defective_in_run_with_training,median_layers_to_training,distinct_test_layers_so_far
+1,420,0.880918,0.897619,6,247,0.817814,30.0,420
+2,421,0.738278,0.72209,6,241,0.589212,30.0,776
+3,417,0.445618,0.496403,6,247,0.45749,41.0,980
+4,417,0.751512,0.757794,6,237,0.835443,33.0,1118
+5,422,0.888165,0.907583,6,252,0.730159,28.0,1327

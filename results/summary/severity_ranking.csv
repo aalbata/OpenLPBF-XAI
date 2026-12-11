@@ -1,0 +1,7 @@
+definition,kendall_tau_vs_published,lowest_mae_model,order_by_mae,mae_pb_resnet18,mae_ot_resnet18,mae_pb_effb0,mae_ot_effb0,mae_fusion_early,mae_fusion_late,mae_fusion_xattn,late_minus_pb_mae,ci_low,ci_high
+published,1.0,fusion_xattn,fusion_xattn < pb_effb0 < fusion_late < fusion_early < pb_resnet18 < ot_effb0 < ot_resnet18,8.315376,9.594375,7.529676,9.253911,7.719584,7.577382,7.068372,-0.737994,-1.427889,-0.051175
+equal_weights,0.428571,pb_effb0,pb_effb0 < fusion_late < fusion_early < pb_resnet18 < ot_effb0 < ot_resnet18 < fusion_xattn,9.868579,10.891626,8.819959,10.727045,9.859958,9.321233,11.820072,-0.547345,-2.742659,1.761957
+no_agreement,0.52381,pb_effb0,pb_effb0 < fusion_early < fusion_late < pb_resnet18 < fusion_xattn < ot_effb0 < ot_resnet18,6.92568,9.281428,5.364217,8.3138,6.34302,6.572469,7.148892,-0.353211,-1.219194,0.520259
+area_terms_only,0.428571,fusion_late,fusion_late < pb_effb0 < pb_resnet18 < fusion_early < fusion_xattn < ot_effb0 < ot_resnet18,4.919511,10.78285,4.536142,8.344797,5.06315,4.269222,5.644127,-0.650289,-1.248478,-0.080407
+caps_raised,0.52381,pb_effb0,pb_effb0 < pb_resnet18 < fusion_late < fusion_xattn < fusion_early < ot_effb0 < ot_resnet18,7.812208,9.437168,7.349558,8.634922,8.447317,7.981901,8.207072,0.169693,-1.010949,1.34016
+caps_lowered,0.714286,pb_effb0,pb_effb0 < fusion_late < fusion_xattn < pb_resnet18 < fusion_early < ot_effb0 < ot_resnet18,8.826569,9.954885,7.654615,9.933312,9.433056,8.557786,8.64147,-0.268783,-1.839201,1.270223

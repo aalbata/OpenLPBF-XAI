@@ -1,0 +1,4 @@
+test_job,n_train,n_test,train_mean_severity,test_mean_severity,constant_sev_mae
+job1,1385,998,48.8814,6.7119,42.547
+job2,2026,271,33.8442,14.5668,19.3187
+job3,1081,1367,8.1123,52.7031,49.034

@@ -1,0 +1,4 @@
+job,n_paired,positives,roc_auc_layer_number,label_runs
+job1,998,409,0.083815,148
+job2,271,132,0.996566,6
+job3,1367,1002,0.958964,36

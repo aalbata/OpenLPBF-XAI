@@ -1,0 +1,2 @@
+encoder,image,n,build_balanced_accuracy,chance
+resnet18,after_powder,400,0.9975,0.2

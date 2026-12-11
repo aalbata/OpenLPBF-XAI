@@ -1,0 +1,50 @@
+equal_weights:
+  weights:
+    total_area: 0.25
+    largest_area: 0.25
+    count: 0.25
+    agreement: 0.25
+  caps:
+    total_area_frac: 0.15
+    largest_area_frac: 0.08
+  count_scale: 4.0
+no_agreement:
+  weights:
+    total_area: 0.47058823529411764
+    largest_area: 0.2941176470588235
+    count: 0.23529411764705882
+    agreement: 0.0
+  caps:
+    total_area_frac: 0.15
+    largest_area_frac: 0.08
+  count_scale: 4.0
+area_terms_only:
+  weights:
+    total_area: 0.6153846153846154
+    largest_area: 0.3846153846153846
+    count: 0.0
+    agreement: 0.0
+  caps:
+    total_area_frac: 0.15
+    largest_area_frac: 0.08
+  count_scale: 4.0
+caps_raised:
+  weights:
+    total_area: 0.4
+    largest_area: 0.25
+    count: 0.2
+    agreement: 0.15
+  caps:
+    total_area_frac: 0.22499999999999998
+    largest_area_frac: 0.12
+  count_scale: 4.0
+caps_lowered:
+  weights:
+    total_area: 0.4
+    largest_area: 0.25
+    count: 0.2
+    agreement: 0.15
+  caps:
+    total_area_frac: 0.075
+    largest_area_frac: 0.04
+  count_scale: 4.0

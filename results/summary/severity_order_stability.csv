@@ -1,0 +1,14 @@
+pair_of,a,b,kendall_tau,lowest_mae_model_a,lowest_mae_model_b
+training_seeds_configuration_1,17,18,0.428571,fusion_xattn,fusion_xattn
+training_seeds_configuration_1,17,19,0.238095,fusion_xattn,fusion_early
+training_seeds_configuration_1,18,19,0.428571,fusion_xattn,fusion_early
+split_configurations,1,2,-0.047619,fusion_xattn,pb_resnet18
+split_configurations,1,3,0.238095,fusion_xattn,pb_resnet18
+split_configurations,1,4,0.52381,fusion_xattn,fusion_early
+split_configurations,1,5,0.619048,fusion_xattn,pb_effb0
+split_configurations,2,3,0.52381,pb_resnet18,pb_resnet18
+split_configurations,2,4,0.047619,pb_resnet18,fusion_early
+split_configurations,2,5,0.142857,pb_resnet18,pb_effb0
+split_configurations,3,4,0.142857,pb_resnet18,fusion_early
+split_configurations,3,5,0.238095,pb_resnet18,pb_effb0
+split_configurations,4,5,0.714286,fusion_early,pb_effb0
